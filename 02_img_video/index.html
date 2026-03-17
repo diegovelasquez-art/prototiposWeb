@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--Declara el tipo de documento. Indica al navegador que usara HTML55 -->
+<html lamg="es">
+<!-- Elemento principal del documento HTML. lang="es" Indica que el contenido esta en "español" -->
+
+<head> <!-- Seccion de configuracion del documento-->
+    <meta charset="UTF-8">
+    <!-- Define la codificacion de caracteres. UTF-8 permite usar correctamente tildes, ñ, simbolos, etc -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que el sitio sea responsable, permite que el diseño se adapte correctamente a celulares y a tablets-->
+    <title>Practicando HTML - img y video</title>
+    <!-- Titulo que aparese en el navegador -->
+    <meta name="author" content="Diego Velasquez">
+    <!-- Indica quien creo el sitio web -->
+    
+    <link rel="stylesheet" href="static/css/style.css">
+    <!-- Conexion con hoja CSS de estilos-->
+</head>
+
+<body>
+    <header> <!-- Encabezado del documento -->
+    <h1>Sitio multimedia personal</h1>
+    </header>
+    <hr> <!-- Crea una linea de division -->
+    <main> <!-- Seccion principal del documento-->
+    <h2>Mis datos:</h2>
+    <p>Nombre: Diego Velasquez<br> <!-- br es un salto de linea -->
+        Curso: 3ºC
+    </p>
+    <hr>
+    <h2>Galeria multimedia</h2>
+    <p>Imagen de ejemplo</p>
+    <img src="static/images/imagen1.jpg" alt="primera imagem" width="300">
+        <img src="static/images/imagen2.webp" alt="primera imagem" width="300">
+    <img src="static/images/imagen3.png" alt="primera imagem" width="300">
+    <hr>
+    <h2>Videos</h2>
+    <video  width="650" controls>
+    <source src="static/videos/video1.mp4" type="video/mp4">
+    </video>
+    <video  width="650" controls>
+    <source src="static/videos/video2.mp4" type="video/mp4">
+    </video>
+    
+</main>
+<footer>
+    <p style="text-align: center;">todos los derechos reservados
+        -<a href="https://pusheen.com/">Mas informacion</a> <!-- Etiqueta <a> para vinculos -->
+    </p>
+</footer>
+</body>
+
+</html>

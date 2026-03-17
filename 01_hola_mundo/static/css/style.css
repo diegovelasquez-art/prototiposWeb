@@ -1,0 +1,20 @@
+header{
+    text-align: center;/* Centrar texto*/
+    background-color:darksalmon;/* Este es el color de fondo*/
+}
+header:hover{background-color: lightsalmon;}
+main {background-color:darksalmon;
+}
+main:hover{background-color: lightsalmon;}
+footer {background-color: darksalmon; 
+}
+footer:hover{background-color: lightsalmon;
+}
+h1{
+    color: beige;/* Cambia color de las letras*/
+}
+h2
+ {color:beige;
+}
+p{color:beige;
+}
